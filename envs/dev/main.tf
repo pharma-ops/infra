@@ -27,11 +27,11 @@ module "eks" {
   env        = local.env
   vpc_id     = module.vpc.vpc_id
   subnet_ids = module.vpc.private_subnets
-  kubernetes_version            = "1.35"
-  node_group_kubernetes_version = "1.35"
+  kubernetes_version            = "1.36"
+  node_group_kubernetes_version = "1.36"
   vpc_cni_version               = "v1.22.3-eksbuild.1"
-  kube_proxy_version            = "v1.34.6-eksbuild.17"
-  coredns_version               = "v1.13.2-eksbuild.11"
+  kube_proxy_version            = "v1.36.0-eksbuild.13"
+  coredns_version               = "v1.14.3-eksbuild.3"
   pod_identity_agent_version    = "v1.3.10-eksbuild.3"
 
   instance_types = ["t3.small"]
