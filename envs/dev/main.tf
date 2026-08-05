@@ -30,7 +30,7 @@ module "eks" {
   kubernetes_version            = "1.35"
   node_group_kubernetes_version = "1.35"
   vpc_cni_version               = "v1.22.3-eksbuild.1"
-  kube_proxy_version            = "v1.35.0-eksbuild.1"
+  kube_proxy_version            = "v1.34.6-eksbuild.17"
   coredns_version               = "v1.13.2-eksbuild.11"
   pod_identity_agent_version    = "v1.3.10-eksbuild.3"
 
