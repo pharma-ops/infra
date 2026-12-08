@@ -4,7 +4,8 @@ locals {
   env     = "dev"
   region  = "us-east-1"
 }
-
+## Initial dev environment setup
+#data "aws_caller_identity" "current" {}
 data "aws_caller_identity" "current" {}
 
 module "vpc" {
